@@ -14,7 +14,7 @@ setup(
         'AES',
         'Security'],
 
-    install_requires=['cryptography==50.0.0'],
+    install_requires=['cryptography==51.0.1'],
 
     classifiers=[
         'Development Status :: 4 - Beta',
